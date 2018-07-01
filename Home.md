@@ -4,15 +4,15 @@ The goal of the library is to make a NodeJS package which can communicate with t
 
 The following is documentation on communications with the 5Q at a low level:
  
-[[Initializing]]*
+[[Initializing]]**
 
-[[Basic Communication]]*
+[[Basic Communication]]**
 
-[[Editing LEDs]]*
+[[Editing LEDs]]**
 
 [[Packet Structure]]
 
-* - Documentation provided by @sebirdman. Thanks!
+** Documentation provided by @sebirdman. Thanks!
 
 
 
