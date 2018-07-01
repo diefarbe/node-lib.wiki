@@ -14,26 +14,14 @@ TODO
 |11-12| uint16 | Up Increment Delay | 
 |13-14| uint16 | Up Hold Level | A Color
 |15-16| uint16 | Up Hold Delay | 
-|13| Color - Fade from |
-|14||
-|15||
-|16||
-|17||
-|18||
-|19||
-|20||
-|21||
-|22||
-|23||
-|24||
-|25||
-|26||
-|27|uint16|Start Delay| Delays the changes from the time of apply, 100 = 1 second NOT MILLISECONDS
-|28||
-|29||
-|30||
-|31||
-|32||
+|17-18| uint16 | Down Minimum Level | A Color
+|19-20| uint16 | Down Decrement
+|21-22| uint16 | Down Decrement Delay
+|23-24| uint16 | Down Hold Level
+|25-26| uint16 | Down Hold Delay
+|27-28| uint16 | Start Delay| Delays the changes from the time of apply, 100 = 1 second NOT MILLISECONDS
+|29-30| uint16 | Reserved
+|31-32| uint16 | Effect Flag | Not much is known about this one yet...
 |33||
 |34||
 |35||
