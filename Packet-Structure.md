@@ -8,14 +8,14 @@ TODO
 |3|Channel|
 |4||
 |5|Key Identifier|
-|6||
-|7||
+|6| ``` /* 0x00 = off, 0x01 = stop animation, 0x02 = start animation */ ```|
+|7| Color - Fade to |
 |8||
-|9||
+|9| ``` /* animation speed; 0x00 = slowest, 0xFF = fastest */ ``` |
 |10||
 |11||
 |12||
-|13||
+|13| Color - Fade from |
 |14||
 |15||
 |16||
