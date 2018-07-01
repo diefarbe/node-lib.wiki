@@ -29,7 +29,7 @@ TODO
 |24||
 |25||
 |26||
-|27|uint16|Start Delay| Delays the changes from the time of apply, 100 = 1 second
+|27|uint16|Start Delay| Delays the changes from the time of apply, 100 = 1 second NOT MILLISECONDS
 |28||
 |29||
 |30||
