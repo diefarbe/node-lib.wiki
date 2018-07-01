@@ -2,9 +2,9 @@ TODO
 
 | Index | Type | Name | Description
 |:----------:|-------------|-------------|-------------|
-|0||NA|
+|0||Unknown|
 |1| uint8 | Packet Type | The type of packet, 0x28 for light
-|2|       | ???     |
+|2|       | Unknown     |
 |3| uint8 | Channel | RGB channel
 |4| uint8 | Unknown | With this set to 0x00 we don't get any changes...
 |5| uint8 |Key Identifier| Determines which portion of the keyboard to light up
