@@ -1,4 +1,4 @@
-TODO
+uint16 is all little endian
 
 | Index | Type | Name | Description
 |:----------:|-------------|-------------|-------------|
