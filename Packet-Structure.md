@@ -9,9 +9,8 @@ TODO
 |4| uint8 | Unknown | With this set to 0x00 we don't get any changes...
 |5| uint8 |Key Identifier| Determines which portion of the keyboard to light up
 |6| uint8 | Effect Id | 0x00 = off, 0x02 = start animation
-|7| uint16 | Up Maximum Level | A Color
-|8||
-|9| Seems to be the default animation time with 0x01 ~ 1 second, 0x02 ~1.8 seconds, and 0x03 2.6 seconds and so on. ``` /* animation speed; 0x00 = slowest, 0xFF = fastest */ ``` |
+|7-8| uint16 | Up Maximum Level | A Color
+|9-10| uint16 | Up Increment | Seems to be the default animation time with 0x01 ~ 1 second, 0x02 ~1.8 seconds, and 0x03 2.6 seconds and so on. ``` /* animation speed; 0x00 = slowest, 0xFF = fastest */ ``` |
 |10| Seems to be a multiplier for byte 9. A modifier of 0x01 ~4.4,  0x02 2.38, 0x03 ~ 1.62 - EX: If you want an animation time of 5 seconds you would set byte 09 to 0x06 (~5.3seconds) with a multiplier of 0.94 (0x06 in byte 10) |
 |11| Seems to change the default 'step width' width which the color gradients raises. However, it shortens the animation extremely. |
 |12| Some kind of a waiting time between the color gradient raise of byte 11. Appears to be like a sleep or something. |
