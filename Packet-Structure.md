@@ -1,9 +1,9 @@
 TODO
 
-| Position | Description |
-|:----------:|-------------|
+| Index | Type | Name | Description
+|:----------:|-------------|-------------|-------------|
 |0||
-|1||
+|1| uint8 | Packet Type | The type of packet, 0x28 for light
 |2||
 |3|Channel|
 |4||
@@ -29,7 +29,7 @@ TODO
 |24||
 |25||
 |26||
-|27||
+|27|uint16|Start Delay| Delays the changes from the time of apply, 100 = 1 second
 |28||
 |29||
 |30||
