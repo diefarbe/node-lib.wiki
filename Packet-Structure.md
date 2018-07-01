@@ -17,7 +17,7 @@ TODO
 |17-18| uint16 | Down Minimum Level | A Color
 |19-20| uint16 | Down Decrement
 |21-22| uint16 | Down Decrement Delay
-|23-24| uint16 | Down Hold Level
+|23-24| uint16 | Down Hold Level |  A Color
 |25-26| uint16 | Down Hold Delay
 |27-28| uint16 | Start Delay| Delays the changes from the time of apply, 100 = 1 second NOT MILLISECONDS
 |29-30| uint16 | Reserved
