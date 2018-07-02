@@ -9,12 +9,12 @@ uint16 is all little endian
 |4| uint8 | Unknown | With this set to 0x00 we don't get any changes...
 |5| uint8 |Key Identifier| Determines which portion of the keyboard to light up
 |6| uint8 | Effect Id | 0x00 = off, 0x02 = start animation
-|7-8| uint16 | Up Maximum Level | A Color
+|7-8| uint16 | Up Maximum Level | This is the lowest level that the color can reach.
 |9-10| uint16 | Up Increment | Seems to be the default animation time with 0x01 ~ 1 second, 0x02 ~1.8 seconds, and 0x03 2.6 seconds and so on. ``` /* animation speed; 0x00 = slowest, 0xFF = fastest */ ``` |
 |11-12| uint16 | Up Increment Delay | 
 |13-14| uint16 | Up Hold Level | A Color
 |15-16| uint16 | Up Hold Delay | In order for a transition to happen, you must specify delay
-|17-18| uint16 | Down Minimum Level | A Color
+|17-18| uint16 | Down Minimum Level | This is the lowest level that the color can reach.
 |19-20| uint16 | Down Decrement
 |21-22| uint16 | Down Decrement Delay
 |23-24| uint16 | Down Hold Level |  A Color
