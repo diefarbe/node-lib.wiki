@@ -13,12 +13,12 @@ uint16 is all little endian
 |9-10| uint16 | Up Increment | Seems to be the default animation time with 0x01 ~ 1 second, 0x02 ~1.8 seconds, and 0x03 2.6 seconds and so on. ``` /* animation speed; 0x00 = slowest, 0xFF = fastest */ ``` |
 |11-12| uint16 | Up Increment Delay | 
 |13-14| uint16 | Up Hold Level | A Color
-|15-16| uint16 | Up Hold Delay | 
+|15-16| uint16 | Up Hold Delay | In order for a transition to happen, you must specify delay
 |17-18| uint16 | Down Minimum Level | A Color
 |19-20| uint16 | Down Decrement
 |21-22| uint16 | Down Decrement Delay
 |23-24| uint16 | Down Hold Level |  A Color
-|25-26| uint16 | Down Hold Delay
+|25-26| uint16 | Down Hold Delay | In order for a transition to happen, you must specify delay
 |27-28| uint16 | Start Delay| Delays the changes from the time of apply, 100 = 1 second NOT MILLISECONDS
 |29-30| uint16 | Reserved
 |31-32| uint16 | Effect Flag | Not much is known about this one yet...
