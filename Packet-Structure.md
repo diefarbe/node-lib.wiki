@@ -4,7 +4,7 @@ uint16 is all little endian
 
 When you want to transition, by default, the colors will move from one to another (some kind of smoothing basically)
 
-So say you have #0000FF as the `Up Hold Level ` and the #FF0000 as `Down Hold Level` - the color will move between these two, so you'll see a flash of white in between. To avoid this, you can set `Down Minimum Level` or `Up Maxium Level` - so under the previous condition if i set one of these to #000000, then i wont see that flash of white. Basically if the transition hits the maximum/minimum, it goes straight into the new color.
+So say you have #0000FF as the `Up Hold Level ` and the #FF0000 as `Down Hold Level` - the color will move between these two, so you'll see a flash of white and a blank in between. To avoid this, you can set `Down Minimum Level` or `Up Maximum Level` - so under the previous condition if i set one of these to #000000, then i wont see that flash of white, and if i set both of them to #000000 then i'll only flash between these two colors. Basically if the transition hits the maximum/minimum, it goes straight into the new color.
 
  In order for a transition to happen, you must specify a hold delay
 
