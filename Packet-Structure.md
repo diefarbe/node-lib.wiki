@@ -6,6 +6,8 @@ When you want to transition, by default, the colors will move from one to anothe
 
 So say you have #0000FF as the `Up Hold Level ` and the #FF0000 as `Down Hold Level` - the color will move between these two, so you'll see a flash of white in between. To avoid this, you can set `Down Minimum Level` or `Up Maxium Level` - so under the previous condition if i set one of these to #000000, then i wont see that flash of white. Basically if the transition hits the maximum/minimum, it goes straight into the new color.
 
+ In order for a transition to happen, you must specify a hold delay
+
 | Index | Type | Name | Description
 |:----------:|-------------|-------------|-------------|
 |0||Unknown|
@@ -19,13 +21,13 @@ So say you have #0000FF as the `Up Hold Level ` and the #FF0000 as `Down Hold Le
 |9-10| uint16 | Up Increment | This seems to be how many steps from `Up Hold Level` to `Up Maximum Level` |
 |11-12| uint16 | Up Increment Delay | This is how long it takes to move from `Up Hold Level` to `Up Maximum Level`
 |13-14| uint16 | Up Hold Level | A color, can be the end or beginning depending on Effect Flag
-|15-16| uint16 | Up Hold Delay | In order for a transition to happen, you must specify delay
+|15-16| uint16 | Up Hold Delay | How long should we sit at `Up Hold Level`. 0 > delay < 65535. 1 = 10ms
 |17-18| uint16 | Down Minimum Level | This is the lowest level that the color can reach.
 |19-20| uint16 | Down Decrement | This seems to be how many steps from `Down Hold Level` to `Down Minimum Level`
 |21-22| uint16 | Down Decrement Delay | This is how long it takes to move from `Down Hold Level` to `Down Minimum Level`
 |23-24| uint16 | Down Hold Level | A color, can be the end or beginning depending on Effect Flag
-|25-26| uint16 | Down Hold Delay | In order for a transition to happen, you must specify delay
-|27-28| uint16 | Start Delay| Delays the changes from the time of apply, 100 = 1 second NOT MILLISECONDS
+|25-26| uint16 | Down Hold Delay | How long should we sit at `Down Hold Level`. 0 > delay < 65535. 1 = 10ms
+|27-28| uint16 | Start Delay| How long to wait before we apply the changes. 0 > delay < 65535. 1 = 10ms
 |29-30| uint16 | Reserved
 |31-32| uint16 | Effect Flag | These two bytes change how/if the transitions take place. These are very important. Take a look at the code for the most information on them.
 |33||
