@@ -1,5 +1,11 @@
 uint16 is all little endian
 
+**A Note on transitions:**
+
+When you want to transition, by default, the colors will move from one to another (some kind of smoothing basically)
+
+So say you have #0000FF as the `Up Hold Level ` and the #FF0000 as `Down Hold Level` - the color will move between these two, so you'll see a flash of white in between. To avoid this, you can set `Down Minimum Level` or `Up Maxium Level` - so under the previous condition if i set one of these to #000000, then i wont see that flash of white.
+
 | Index | Type | Name | Description
 |:----------:|-------------|-------------|-------------|
 |0||Unknown|
@@ -15,8 +21,8 @@ uint16 is all little endian
 |13-14| uint16 | Up Hold Level | A Color
 |15-16| uint16 | Up Hold Delay | In order for a transition to happen, you must specify delay
 |17-18| uint16 | Down Minimum Level | This is the lowest level that the color can reach.
-|19-20| uint16 | Down Decrement
-|21-22| uint16 | Down Decrement Delay
+|19-20| uint16 | Down Decrement | This seems to be how many steps from `Down Hold Level` to `Down Minimum Level`
+|21-22| uint16 | Down Decrement Delay | This is how long it takes to move from `Down Hold Level` to `Down Minimum Level`
 |23-24| uint16 | Down Hold Level |  A Color
 |25-26| uint16 | Down Hold Delay | In order for a transition to happen, you must specify delay
 |27-28| uint16 | Start Delay| Delays the changes from the time of apply, 100 = 1 second NOT MILLISECONDS
