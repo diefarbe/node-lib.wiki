@@ -37,3 +37,37 @@
   usagePage: 1,
   usage: 6 }]
 ```
+
+
+```json
+{ vendorId: 9456,
+  productId: 8224,
+  path: '/dev/hidraw4',
+  serialNumber: '0000000000000000',
+  manufacturer: 'Das Keyboard',
+  product: '5Q RGB Mechanical Keyboard',
+  release: 2,
+  interface: 0,
+  usagePage: 11569,
+  usage: 11829 }
+{ vendorId: 9456,
+  productId: 8224,
+  path: '/dev/hidraw6',
+  serialNumber: '0000000000000000',
+  manufacturer: 'Das Keyboard',
+  product: '5Q RGB Mechanical Keyboard',
+  release: 2,
+  interface: 1,
+  usagePage: 11569,
+  usage: 11829 }
+{ vendorId: 9456,
+  productId: 8224,
+  path: '/dev/hidraw7',
+  serialNumber: '0000000000000000',
+  manufacturer: 'Das Keyboard',
+  product: '5Q RGB Mechanical Keyboard',
+  release: 2,
+  interface: 2,
+  usagePage: 11569,
+  usage: 11829 }
+```
