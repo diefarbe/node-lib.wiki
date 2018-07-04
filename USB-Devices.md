@@ -1,4 +1,6 @@
-# The das keyboard 5q shows up as the following on mac (with node-hid)
+## The das keyboard 5q shows up as the following:
+
+### on mac (with node-hid)
 
 ```json
 [{ vendorId: 9456,
