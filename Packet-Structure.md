@@ -16,16 +16,20 @@ So say you have #0000FF as the `Up Hold Level ` and the #FF0000 as `Down Hold Le
 |3| uint8 | Channel | RGB channel
 |4| uint8 | Unknown | With this set to 0x00 we don't get any changes...
 |5| uint8 |Key Identifier| Determines which portion of the keyboard to light up
-|6| uint8 | Effect Id | 0x00 = off, 0x02 = start animation
-|7-8| uint16 | Up Maximum Level | This is the lowest level that the color can reach.
+|6| uint8 | Effect Id | 0x00 = use hardware profile, 0x01 = stop animation, 0x02 = start animation
+|7| uint8 | Up Maximum Level | This is the lowest level that the color can reach.
+|8| uint8 | Up Repeat Count | Up-animation will repeat x times
 |9-10| uint16 | Up Increment | This seems to be how many steps from `Up Hold Level` to `Up Maximum Level` |
 |11-12| uint16 | Up Increment Delay | This is how long it takes to move from `Up Hold Level` to `Up Maximum Level`
-|13-14| uint16 | Up Hold Level | A color, can be the end or beginning depending on Effect Flag
+|13| uint8 | Up Hold Level | A color, can be the end or beginning depending on Effect Flag
+|14| uint8 | Down Repeat Count | Down-animation will repeat x times
 |15-16| uint16 | Up Hold Delay | How long should we sit at `Up Hold Level`. 0 > delay < 65535. 1 = 10ms
-|17-18| uint16 | Down Minimum Level | This is the lowest level that the color can reach.
+|17| uint8 | Down Minimum Level | This is the lowest level that the color can reach.
+|18| uint8 | Unknown | If > 0x00, triggers *something* after a specific time when using UpHoldLevel
 |19-20| uint16 | Down Decrement | This seems to be how many steps from `Down Hold Level` to `Down Minimum Level`
 |21-22| uint16 | Down Decrement Delay | This is how long it takes to move from `Down Hold Level` to `Down Minimum Level`
-|23-24| uint16 | Down Hold Level | A color, can be the end or beginning depending on Effect Flag
+|23| uint8 | Down Hold Level | A color, can be the end or beginning depending on Effect Flag
+|24| uint8 | Unknown | If `Down Hold Level` is 0x00, this seems to be used as a "negative" Down Hold Level - 0xFF = off, 0x00 = max power
 |25-26| uint16 | Down Hold Delay | How long should we sit at `Down Hold Level`. 0 > delay < 65535. 1 = 10ms
 |27-28| uint16 | Start Delay| How long to wait before we apply the changes. 0 > delay < 65535. 1 = 10ms
 |29-30| uint16 | Reserved
