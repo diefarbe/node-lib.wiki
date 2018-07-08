@@ -19,8 +19,8 @@ So say you have #0000FF as the `Up Hold Level ` and the #FF0000 as `Down Hold Le
 |6| uint8 | Effect Id | 0x00 = use hardware profile, 0x01 = stop animation, 0x02 = start animation
 |7| uint8 | Up Maximum Level | This is the lowest level that the color can reach.
 |8| uint8 | Up Repeat Count | Up-animation will repeat x times
-|9-10| uint16 | Up Increment | This seems to be how many steps from `Up Hold Level` to `Up Maximum Level` |
-|11-12| uint16 | Up Increment Delay | This is how long it takes to move from `Up Hold Level` to `Up Maximum Level`
+|9-10| uint16 | Up Increment | This is how much each tick should increase light level `Down Hold Level` to `Up Hold Level` |
+|11-12| uint16 | Up Increment Delay | This is how long each tick should take as we move from from `Down Hold Level` to `Up Hold Level` ( n * 12  = y ms )
 |13| uint8 | Up Hold Level | A color, can be the end or beginning depending on Effect Flag
 |14| uint8 | Down Repeat Count | Down-animation will repeat x times
 |15-16| uint16 | Up Hold Delay | How long should we sit at `Up Hold Level`. 0 > delay < 65535. 1 = 10ms
